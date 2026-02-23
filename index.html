@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Directory - Fetch API Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>User Directory</h1>
+            <p>Fetch user data from JSONPlaceholder API</p>
+        </header>
+
+        <div class="button-group">
+            <button id="loadBtn" class="btn btn-primary">Load Users</button>
+            <button id="reloadBtn" class="btn btn-secondary">Reload</button>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <p>Loading user data...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <p id="errorMessage"></p>
+        </div>
+
+        <div id="usersContainer" class="users-container">
+            <!-- User cards will be inserted here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
